@@ -37,7 +37,7 @@
 
 html,
 body {
-    width: auto;
+/*     width: auto; */
     scroll-behavior: smooth;
     background-color: transparent;
     margin: var(--header-height) 0 0 0;
@@ -940,3 +940,4 @@ main .btn:hover {
         height: px;
     }
 }
+
